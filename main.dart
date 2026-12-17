@@ -35,7 +35,7 @@ class _ScalperAppState extends State<ScalperApp> {
           surface: Color(0xFF121B2A),
         ),
         useMaterial3: true,
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           color: const Color(0xFF121B2A),
           elevation: 0,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
